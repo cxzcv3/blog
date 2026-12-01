@@ -1,7 +1,7 @@
 ---
 title: Vulnhub DC-1 靶机渗透记录
 date: 2026-11-28 00:37:23
-
+categories: [DC系列, Vulnhub DC-1]
 ---
 
 > 靶机环境仅用于本地学习
